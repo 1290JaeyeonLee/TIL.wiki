@@ -419,7 +419,7 @@ class SurveyClickStream {
 
 ## 6. 이미지 압축
 
-https://tinypng. com/
+https://tinypng.com/
 
 
 
