@@ -51,12 +51,6 @@ npx create-veeva-project Test_sc01-2020
 -  gen-zip.sh 파일 경로 변경하기 
 
 
-
-- gen-scss.sh추가
-- _unit.scss 추가
-
-
-
 ## 3. sh 파일 경로 확인하기
 
 
@@ -530,10 +524,6 @@ com.vclm.mtconfig
 - 날짜 오늘로 변경
 - Run Report버튼 클릭
  - Auxillary Id = > Account ID
-
-interact123@
-
-
 
 
 ## Simulator 에 veeva app 이 install 되지 않음
